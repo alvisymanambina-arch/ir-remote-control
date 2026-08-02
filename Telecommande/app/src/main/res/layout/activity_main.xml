@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/remote_gradient"
+        android:layout_margin="12dp"
+        android:elevation="10dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/bottom_settings">
+
+        <!-- Top LED / TV, TER, SAT, DVD -->
+        <View android:layout_width="4dp" android:layout_height="4dp" android:background="#44FF0000" android:layout_gravity="center" android:layout_marginBottom="4dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+            <Button style="@style/RemoteButton" android:text="TV" android:textSize="9sp"/>
+            <Button style="@style/RemoteButton" android:text="TER" android:textSize="9sp"/>
+            <Button style="@style/RemoteButton" android:text="SAT" android:textSize="9sp"/>
+            <Button style="@style/RemoteButton" android:text="DVD" android:textSize="9sp"/>
+        </LinearLayout>
+
+        <!-- Number Pad -->
+        <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="0,1,2">
+            <TableRow>
+                <Button style="@style/RemoteButton" android:text="1" />
+                <Button style="@style/RemoteButton" android:text="2" />
+                <Button style="@style/RemoteButton" android:text="3" />
+            </TableRow>
+            <TableRow>
+                <Button style="@style/RemoteButton" android:text="4" />
+                <Button style="@style/RemoteButton" android:text="5" />
+                <Button style="@style/RemoteButton" android:text="6" />
+            </TableRow>
+            <TableRow>
+                <Button style="@style/RemoteButton" android:text="7" />
+                <Button style="@style/RemoteButton" android:text="8" />
+                <Button style="@style/RemoteButton" android:text="9" />
+            </TableRow>
+            <TableRow android:layout_marginBottom="8dp">
+                <Button style="@style/RemoteButton" android:text="i" />
+                <Button style="@style/RemoteButton" android:text="0" />
+                <ImageButton android:id="@+id/btn_back" style="@style/RemoteButton" android:src="@android:drawable/ic_menu_revert" app:tint="@color/text_white" android:scaleType="centerInside" android:padding="8dp"/>
+            </TableRow>
+        </TableLayout>
+
+        <!-- Vol / Mute / Ch Section -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:layout_marginBottom="8dp">
+            <LinearLayout android:layout_width="50dp" android:layout_height="110dp" android:orientation="vertical" android:background="@drawable/button_shape" android:elevation="4dp">
+                <Button style="@style/RemoteButton" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:text="+" android:background="@null" android:textSize="18sp"/>
+                <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@android:drawable/ic_lock_silent_mode_off" app:tint="@color/text_white" android:layout_gravity="center"/>
+                <Button style="@style/RemoteButton" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:text="-" android:background="@null" android:textSize="18sp"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="60dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginHorizontal="20dp">
+                <Button style="@style/RemoteButton" android:layout_width="match_parent" android:text="PP" android:layout_height="30dp" android:textSize="9sp"/>
+                <ImageButton android:id="@+id/btn_mute" style="@style/RemoteButton" android:layout_width="match_parent" android:layout_height="30dp" android:src="@android:drawable/ic_lock_silent_mode" app:tint="@color/text_white" android:padding="6dp" android:scaleType="centerInside"/>
+                <Button style="@style/RemoteButton" android:layout_width="match_parent" android:text="TOOL" android:layout_height="30dp" android:textSize="8sp"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="50dp" android:layout_height="110dp" android:orientation="vertical" android:background="@drawable/button_shape" android:elevation="4dp">
+                <Button style="@style/RemoteButton" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:text="+" android:background="@null" android:textSize="18sp"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="P" android:textColor="@color/text_white" android:gravity="center" android:textStyle="bold"/>
+                <Button style="@style/RemoteButton" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:text="-" android:background="@null" android:textSize="18sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Navigation Section -->
+        <GridLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:columnCount="3" android:layout_gravity="center" android:layout_marginBottom="8dp">
+            <Button style="@style/RemoteButton" android:layout_width="50dp" android:text="MENU" android:textSize="8sp"/>
+            <Button style="@style/RemoteButton" android:layout_width="50dp" android:text="▲"/>
+            <Button style="@style/RemoteButton" android:layout_width="50dp" android:text="GUIDE" android:textSize="8sp"/>
+
+            <Button style="@style/RemoteButton" android:layout_width="50dp" android:text="◀"/>
+            <Button style="@style/RemoteButton" android:layout_width="50dp" android:text="OK" android:backgroundTint="#222222" android:textColor="@color/text_white"/>
+            <Button style="@style/RemoteButton" android:layout_width="50dp" android:text="▶"/>
+
+            <Button style="@style/RemoteButton" android:layout_width="50dp" android:text="BACK" android:textSize="8sp"/>
+            <Button style="@style/RemoteButton" android:layout_width="50dp" android:text="▼"/>
+            <Button style="@style/RemoteButton" android:text="EXIT" android:textSize="8sp" android:layout_width="50dp"/>
+        </GridLayout>
+
+        <!-- Color Buttons -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="4dp">
+            <View style="@style/ColorBtn" android:backgroundTint="@color/color_red" />
+            <View style="@style/ColorBtn" android:backgroundTint="@color/color_green" />
+            <View style="@style/ColorBtn" android:backgroundTint="@color/color_yellow" />
+            <View style="@style/ColorBtn" android:backgroundTint="@color/color_blue" />
+        </LinearLayout>
+
+        <!-- Media Controls & Power -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+             <ImageButton style="@style/RemoteButton" android:layout_weight="0" android:layout_width="40dp" android:src="@android:drawable/ic_menu_info_details" app:tint="@color/text_white" android:background="@null"/>
+             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal" android:gravity="center">
+                <ImageButton android:id="@+id/btn_play" style="@style/RemoteButton" android:layout_width="30dp" android:src="@android:drawable/ic_media_play" app:tint="@color/text_white" android:padding="6dp"/>
+                <ImageButton android:id="@+id/btn_pause" style="@style/RemoteButton" android:layout_width="30dp" android:src="@android:drawable/ic_media_pause" app:tint="@color/text_white" android:padding="6dp"/>
+             </LinearLayout>
+             <ImageButton android:id="@+id/btn_power" android:layout_width="45dp" android:layout_height="35dp" android:src="@android:drawable/ic_lock_power_off" app:tint="@color/text_white" android:background="@drawable/button_shape" android:backgroundTint="@color/power_orange" android:padding="6dp" android:scaleType="centerInside" android:elevation="6dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Bottom Settings Bar -->
+    <LinearLayout
+        android:id="@+id/bottom_settings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#111111"
+        android:padding="6dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Spinner android:id="@+id/spinner_connection" android:layout_width="0dp" android:layout_height="30dp" android:layout_weight="1" android:entries="@array/connection_methods" android:backgroundTint="@color/text_white"/>
+            <Spinner android:id="@+id/spinner_protocol" android:layout_width="0dp" android:layout_height="30dp" android:layout_weight="1" android:entries="@array/ir_protocols" android:backgroundTint="@color/text_white"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="2dp">
+            <EditText android:id="@+id/edit_address" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="IP / BT Address" android:textColor="@color/text_white" android:textColorHint="#666666" android:textSize="11sp" android:background="@null" android:padding="4dp" android:inputType="text"/>
+            <Button android:id="@+id/btn_connect" android:layout_width="wrap_content" android:layout_height="30dp" android:text="OK" android:textSize="10sp" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:textColor="@color/text_white" app:strokeColor="@color/text_white" android:insetTop="0dp" android:insetBottom="0dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

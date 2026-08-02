@@ -1,0 +1,97 @@
+# ============================================================
+# Universal IR Remote Control System - .gitignore
+# ============================================================
+
+# ===================== CCS C / PIC ===========================
+# Build artifacts
+*.cof
+*.hex
+*.lst
+*.err
+*.esym
+*.sym
+*.STA
+*.tre
+*.xsym
+*.o
+*.obj
+*.map
+*.elf
+*.eep
+*.bin
+
+# CCS C project workspace / temporary
+*.ccspjt
+*.project
+*.ccsproject
+
+# PIC history/backup folder (CCS C IDE local history)
+__history/
+
+# ===================== Arduino / ESP32 =======================
+# Arduino build output
+build/
+
+# Compiled binaries
+*.with_bootloader.hex
+*.with_bootloader.bin
+
+# ===================== Android ===============================
+# Gradle / Android Studio build
+Telecommande/.gradle/
+Telecommande/build/
+Telecommande/app/build/
+Telecommande/captures/
+Telecommande/.cxx/
+
+# Android Studio local config
+Telecommande/local.properties
+Telecommande/.idea/
+*.iml
+
+# Android signing / keystore (never commit keys!)
+*.jks
+*.keystore
+keystore.properties
+
+# ===================== IDE / Editors =========================
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains ( IntelliJ / Android Studio / CLion )
+.idea/
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Sublime / Vim / Emacs
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*~
+*.swo
+
+# ===================== OS Files ==============================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+._*
+
+# Linux
+*~
+
+# ===================== Logs / Temp ===========================
+*.log
+*.tmp
+*.bak
+*.cache

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="remote_body">#1A1A1A</color>
+    <color name="button_grey">#333333</color>
+    <color name="button_pressed">#444444</color>
+    <color name="power_orange">#FF6600</color>
+    <color name="text_white">#EEEEEE</color>
+    <color name="color_red">#FF0000</color>
+    <color name="color_green">#00FF00</color>
+    <color name="color_yellow">#FFFF00</color>
+    <color name="color_blue">#0000FF</color>
+    <color name="glass_white">#1AFFFFFF</color>
+    <color name="glass_white_stroke">#33FFFFFF</color>
+</resources>

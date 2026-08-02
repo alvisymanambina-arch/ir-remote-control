@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Telecommande</string>
+    <string-array name="connection_methods">
+        <item>Wi-Fi WebSocket</item>
+        <item>Wi-Fi HTTP</item>
+        <item>Bluetooth</item>
+    </string-array>
+    <string-array name="ir_protocols">
+        <item>NEC</item>
+        <item>Sony</item>
+    </string-array>
+</resources>
